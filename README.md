@@ -1,4 +1,4 @@
-# 🐍 PYTHON LOOPS & FUNCTIONS
+#  PYTHON LOOPS & FUNCTIONS
 
 While Loop (Number Guessing Game) | For Loop (Multiplication Table) | Functions (BMI Calculator)
 
